@@ -1,31 +1,19 @@
 
        
         
-        function getNum(){
-             let addressForClass= document.querySelector("#task1Output");
-
-            let qtyDiv= document.querySelector("#qty");
-            let outputDiv= document.querySelector("#task1Output"); 
-            console.log(outputDiv);
             
-        
-            let num = prompt("enter a number: ");
-            num= parseInt(num); 
-        
-           
-                qtyDiv.textContent = "Number is: " + num; 
-                
-                let percent= prompt("enter a percentage: ");
-                percent= parseFloat(percent);  
+    function getNum() {
+    let qtyDiv = document.querySelector("#qty");
+    let outputDiv = document.querySelector("#task1Output");
 
-        
-                console.log(percent);
-                 let res= (percent/100)* num; 
-                 //outputDiv.textContent = "hhh";//
-                 outputDiv.textContent = `${percent}% of ${num}, is ${res}`;
+    let num = parseInt(prompt("Enter a number: "));
+    qtyDiv.textContent = "Number is: " + num;
 
-                } 
+    let percent = parseFloat(prompt("Enter a percentage: "));
+    let res = (percent / 100) * num;
 
+    outputDiv.textContent = `${percent}% of ${num} is ${res}`;
+}
 
         function getGrade(){
              let addressForClass= document.querySelector("#task2Output");
@@ -214,5 +202,6 @@ console.log(V); // 42
             
     
         
+
 
 
